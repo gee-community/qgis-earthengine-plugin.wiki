@@ -7,3 +7,5 @@ From Plugin Builder:
 * Test the plugin by enabling it in the QGIS plugin manager
 * Customize it by editing the implementation file: ``qgis-earthengine-plugin.py``
 * Modify your user interface by opening EarthEnginePlugin.ui in Qt Designer
+
+* http://www.qgis.org/pyqgis-cookbook/index.html
