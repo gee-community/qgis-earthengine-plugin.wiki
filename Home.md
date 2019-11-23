@@ -1,1 +1,1 @@
-... to be done, see [docs/README.md](../docs/README.md) for now.
+... to be done, see [docs/README.md](../master/docs/README.md) for now.
