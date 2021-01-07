@@ -27,3 +27,9 @@ To generate the installable zip package
 ```
 paver package
 ``` 
+
+### Random Links
+
+* [Ujaval Gandhi](https://twitter.com/spatialthoughts) - [QGIS Plugin Builder](http://g-sherman.github.io/Qgis-Plugin-Builder/)
+* JetBrains - [PyCharm](https://www.jetbrains.com/pycharm/)
+
